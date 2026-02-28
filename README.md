@@ -31,15 +31,15 @@ Dosya tabanlı veri yönetimi kullanır ve kullanıcı dostu menü sistemi ile i
 ---
 
 ## Kullanılan Yapılar (Struct'lar)
-typedef struct Departman
-{
+
+```c
+typedef struct Departman {
     int departmanID;         // Departman numarası (ID)
     char departmanAdi[30];   // Departman adı
     int personelSayisi;      // Departmandaki personel sayısı
 } departman;
 
-typedef struct Iletisim
-{
+typedef struct Iletisim {
     char sehir[20];      // Şehir
     char ilce[20];       // İlçe
     char adres[40];      // Adres
@@ -47,16 +47,14 @@ typedef struct Iletisim
     char eposta[30];     // E-posta adresi
 } iletisim;
 
-typedef struct KisiselBilgiler
-{
+typedef struct KisiselBilgiler {
     char dogumTarihi[20]; // Doğum tarihi
     char dogumYeri[30];   // Doğum yeri
     char cinsiyet;        // Cinsiyet (E/K)
     char medeniDurum;     // Medeni durum (E/B)
 } kisiselBilgiler;
 
-typedef struct Personel
-{
+typedef struct Personel {
     char personelTC[12];           // TC kimlik numarası (primary key)
     int departmanID;               // Departman ID
     char adSoyad[30];              // Ad Soyad
