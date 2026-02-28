@@ -30,6 +30,25 @@ Dosya tabanlı veri yönetimi kullanır ve kullanıcı dostu menü sistemi ile i
 
 ---
 
+## Dosya Yapısı
+
+| Dosya Adı                  | Açıklama                                      |
+|-----------------------------|-----------------------------------------------|
+| `departmanlar.dat`          | Departman kayıtları                           |
+| `personeller.dat`           | Personel kayıtları                            |
+| `departmanNumaralari.dat`   | Departman ID numaralarını tutar               |
+| `yedek.dat`                 | Personel silme işleminde geçici yedek        |
+| `silinenler.dat`            | Departman silme işleminde geçici yedek       |
+
+---
+
+## Geliştirme Notları
+- Program **struct içi struct** kullanımı ile veri bütünlüğü sağlar.  
+- Dosya işlemleri **binary modda** yapılmaktadır (`rb`, `wb`, `ab`, vb.).  
+- **Departman silme** işlemi yalnızca departmanda personel yoksa yapılabilir.  
+- Personel **departman değiştirdiğinde** eski departmandaki personel sayısı 1 azalır, yeni departmandaki sayısı 1 artar.  
+- Program, **Windows** için `system("cls")` ile ekran temizler; Linux/Mac kullanıcıları için `system("clear")` olarak değiştirilmelidir.
+
 ## Kullanılan Yapılar (Struct'lar)
 
 ```c
@@ -65,23 +84,5 @@ typedef struct Personel {
     iletisim iletisim;                 // İletişim bilgileri
 } personel;
 
----
 
-## Dosya Yapısı
 
-| Dosya Adı                  | Açıklama                                      |
-|-----------------------------|-----------------------------------------------|
-| `departmanlar.dat`          | Departman kayıtları                           |
-| `personeller.dat`           | Personel kayıtları                            |
-| `departmanNumaralari.dat`   | Departman ID numaralarını tutar               |
-| `yedek.dat`                 | Personel silme işleminde geçici yedek        |
-| `silinenler.dat`            | Departman silme işleminde geçici yedek       |
-
----
-
-## Geliştirme Notları
-- Program **struct içi struct** kullanımı ile veri bütünlüğü sağlar.  
-- Dosya işlemleri **binary modda** yapılmaktadır (`rb`, `wb`, `ab`, vb.).  
-- **Departman silme** işlemi yalnızca departmanda personel yoksa yapılabilir.  
-- Personel **departman değiştirdiğinde** eski departmandaki personel sayısı 1 azalır, yeni departmandaki sayısı 1 artar.  
-- Program, **Windows** için `system("cls")` ile ekran temizler; Linux/Mac kullanıcıları için `system("clear")` olarak değiştirilmelidir.
