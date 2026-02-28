@@ -31,9 +31,6 @@ Dosya tabanlı veri yönetimi kullanır ve kullanıcı dostu menü sistemi ile i
 ---
 
 ## Kullanılan Yapılar (Struct'lar)
-
-### 1. Departman Yapısı
-```c
 typedef struct Departman
 {
     int departmanID;         // Departman numarası (ID)
@@ -89,4 +86,4 @@ typedef struct Personel
 - Dosya işlemleri **binary modda** yapılmaktadır (`rb`, `wb`, `ab`, vb.).  
 - **Departman silme** işlemi yalnızca departmanda personel yoksa yapılabilir.  
 - Personel **departman değiştirdiğinde** eski departmandaki personel sayısı 1 azalır, yeni departmandaki sayısı 1 artar.  
-- Program, **Windows** için `system("cls")` ile ekran temizler; Linux/Mac kullanıcıları için `system("clear")` olarak değiştirilmelidir.  
+- Program, **Windows** için `system("cls")` ile ekran temizler; Linux/Mac kullanıcıları için `system("clear")` olarak değiştirilmelidir.
